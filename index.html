@@ -1,0 +1,25 @@
+Mina & Semon @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap'); *{margin:0;padding:0;box-sizing:border-box}body{font-family:Poppins,sans-serif;background:#12010a;color:#fff;overflow-x:hidden}body:before{content:'';position:fixed;inset:0;background:radial-gradient(circle at top,#ff4f8b33,transparent 40%),linear-gradient(135deg,#450012,#12010a,#2d0012);z-index:-2}.glitter{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff8 1px,transparent 1px);background-size:30px 30px;animation:twinkle 4s linear infinite;opacity:.4}.navbar{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;padding:15px 22px;background:#0007;backdrop-filter:blur(8px);z-index:9}.brand{font-family:Cinzel,serif;font-size:1.2rem}.details{text-align:right;font-size:.8rem}.hero{height:100vh;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:20px}.hero h1{font-family:Cinzel,serif;font-size:3rem;background:linear-gradient(45deg,#ff4d6d,#ff9ac2,#ffd1dc);-webkit-background-clip:text;color:transparent;animation:fadeUp 2s ease}.hero p{margin-top:15px;opacity:.9}.scroll{margin-top:35px;animation:bounce 2s infinite}.section{padding:90px 20px;max-width:1100px;margin:auto}.card{background:#ffffff10;transform:translateY(40px);opacity:.2;transition:1s;border:1px solid #ffffff22;border-radius:24px;padding:25px;box-shadow:0 10px 30px #0006}.envelope{width:260px;height:170px;margin:20px auto;position:relative;cursor:pointer}.env-base,.env-flap{position:absolute;width:100%;height:100%;border-radius:12px;background:linear-gradient(45deg,#b3003c,#ff5f8f)}.env-flap{transform-origin:top;transition:1s}.letter{position:absolute;left:10%;top:20%;width:80%;height:70%;background:#fff;color:#333;padding:10px;border-radius:10px;transition:1s;font-size:.8rem;overflow:auto}.open .env-flap{transform:rotateX(180deg)}.open .letter{top:-60%}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.ph{height:180px;border-radius:18px;border:2px dashed #ffffff55;display:flex;align-items:center;justify-content:center;background:#ffffff0d}.music{position:fixed;bottom:18px;right:18px;width:58px;height:58px;border:none;border-radius:50%;background:linear-gradient(45deg,#ff4d6d,#ff8db4);color:#fff;font-size:1.2rem;box-shadow:0 8px 20px #0008;z-index:10}.rose{position:fixed;top:-20px;font-size:20px;animation:fall linear forwards}.mapbtn{display:inline-block;margin-top:12px;padding:12px 18px;border-radius:30px;background:linear-gradient(45deg,#ff4d6d,#ff8db4);color:#fff;text-decoration:none}@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}@keyframes bounce{50%{transform:translateY(10px)}}@keyframes twinkle{to{transform:translateY(30px)}}@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.8}}@keyframes pulse{50%{transform:scale(1.08);opacity:.5}}@media(max-width:600px){.hero h1{font-size:2.2rem}.details{font-size:.7rem}} 
+Mina & Semon
+28/6/2026
+Vib Hall
+Mina & Semon
+The Grand Royal Wedding Experience
+⌄ Discover Our Story ⌄
+Open The Letter
+To our beloved guests, with joyful hearts we invite you to celebrate the union of Mina & Semon. Your presence will make our happiness complete. Join us for an unforgettable royal evening filled with love, elegance, and beautiful memories.
+Gallery
+
+Photo 1
+Photo 2
+Photo 3
+Photo 4
+Photo 5
+Photo 6
+Photo 7
+Photo 8
+Photo 9
+Photo 10
+Venue
+Vib Hall
+Open Map
+♫ function openEnvelope(el){el.classList.toggle('open');document.body.style.scrollBehavior='smooth';setTimeout(()=>window.scrollTo({top:window.innerHeight*1.35,behavior:'smooth'}),700);} window.addEventListener('scroll',()=>{document.querySelectorAll('.card').forEach(c=>{const r=c.getBoundingClientRect();if(r.top<window.innerHeight-80){c.style.transform='translateY(0)';c.style.opacity='1';}else{c.style.transform='translateY(40px)';c.style.opacity='.2';}})}); <p>const audio=document.getElementById('bgm');audio.volume=0; function fade(target){let v=audio.volume;let id=setInterval(()=&gt;{v+=target&gt;v?0.05:-0.05;audio.volume=Math.max(0,Math.min(1,v));if((target&gt;v&amp;&amp;v&gt;=target)||(target&lt;v&amp;&amp;v&lt;=target)){clearInterval(id);audio.volume=target;if(target===0)audio.pause();}},120)} function toggleMusic(){if(audio.paused){audio.play();fade(.8)}else{fade(0)}} setInterval(()=&gt;{const r=document.createElement('div');r.className='rose';r.innerHTML=Math.random()&gt;0.5?'🌹':'✨';r.style.left=Math.random()*100+'vw';r.style.animationDuration=(4+Math.random()*4)+'s';r.style.fontSize=(16+Math.random()*16)+'px';document.body.appendChild(r);setTimeout(()=&gt;r.remove(),9000)},500)
